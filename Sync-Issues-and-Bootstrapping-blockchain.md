@@ -18,7 +18,7 @@ C:\Users\<put-your-username-here>\AppData\Roaming\Corgicoin\
 
 # Resolve sync issues by adding nodes to `Corgicoin.conf`
 
-Create a file called `litedoge.conf` in your data directory and add following lines to speed up syncing:
+Create a text file called `corgicoin.conf` in your data directory and add following lines to speed up syncing:
 
 ```
 addnode=122.57.94.235:29092
