@@ -4,7 +4,7 @@ Location of the data directory depends on your operating system:
 
 ```
 # Windows XP
-C:\Documents and Settings\<put-your-username-here>\Application Data\LiteDoge\
+C:\Documents and Settings\<put-your-username-here>\Application Data\Corgicoin\
 
 # Windows Vista, Windows 7, Windows 8/8.1 and Windows 10
 C:\Users\<put-your-username-here>\AppData\Roaming\Corgicoin\
@@ -46,7 +46,7 @@ Now restart your wallet and leave it on!
 
 # Bootstrapping the blockchain
 
-If you are in hurry, you can fast forward syncing by downloading the LiteDoge blockchain and bootstrapping it. Download the `bootstrap.dat` file and unpack it replacing everything except `wallet.dat` and `litedoge.conf` in your data directory, and restart the wallet. This time syncing should take only less than hour to complete!
+If you are in hurry, you can fast forward syncing by downloading the Corgicoin blockchain and bootstrapping it. Download the `bootstrap.dat` file and unpack it replacing everything except `wallet.dat` and `corgicoin.conf` in your data directory, and restart the wallet. This time syncing should take only less time to complete syncing the blockchain.
 
 # Blockchain Download:
 Bootstrap file ( up to 2018-02-12 ): https://mega.nz/#!00thnKBA!aGrLPqsqfK8rWM_TtiHIh3upo1RKMJSLaUiOCSuu6lA
