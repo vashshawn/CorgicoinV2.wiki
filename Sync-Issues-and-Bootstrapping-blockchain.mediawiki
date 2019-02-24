@@ -49,9 +49,7 @@ Now restart your wallet and leave it on!
 
 If you are in hurry, you can fast forward syncing by downloading the Corgicoin blockchain and bootstrapping it. Download the `bootstrap.dat` file and unpack it replacing everything except `wallet.dat` and `corgicoin.conf` in your data corgicoin blockchain directory, and restart the wallet. This time syncing should take only less time to complete syncing the blockchain.
 
-# Blockchain Download:
- 
-https://drive.google.com/open?id=1xLc8CcxcXIIq4oumGZEoRwnuVd-gcXhE  (Updated to 01-28-2019) 
+# Blockchain Download:https://drive.google.com/open?id=1xLc8CcxcXIIq4oumGZEoRwnuVd-gcXhE  (Updated to 01-28-2019) 
 
-Bootstrap file (Updated to 2-12-2018): https://mega.nz/#!00thnKBA!aGrLPqsqfK8rWM_TtiHIh3upo1RKMJSLaUiOCSuu6lA
+Bootstrap file:https://mega.nz/#!00thnKBA!aGrLPqsqfK8rWM_TtiHIh3upo1RKMJSLaUiOCSuu6lA (Updated to 02-12-2018)
 Close Corgicoin wallet before bootstrapping or updating blockchain files!
